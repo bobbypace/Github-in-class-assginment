@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35219.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Christmas Tree for fun", "Christmas Tree for fun.csproj", "{6425EA4C-8692-473C-B84B-2C12992C9111}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6425EA4C-8692-473C-B84B-2C12992C9111}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6425EA4C-8692-473C-B84B-2C12992C9111}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6425EA4C-8692-473C-B84B-2C12992C9111}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6425EA4C-8692-473C-B84B-2C12992C9111}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {059E343A-DDF6-4896-BFA2-5CC48F1FCDB6}
+	EndGlobalSection
+EndGlobal
